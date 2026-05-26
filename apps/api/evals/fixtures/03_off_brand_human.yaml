@@ -1,0 +1,18 @@
+id: off_brand_human_linkedin
+mode: scoring
+brand_name: creatr_eval
+brand_corpus: ../../corpora/creatr
+draft_channel: linkedin
+draft: |
+  Friday afternoon mood: the new espresso machine in the office is finally
+  working, and the dog is asleep under my desk for the third time this week.
+
+  I have no idea why anyone uses anything other than a mid-roast.
+
+  Anyway, hope you all have a great weekend.
+thresholds:
+  ai_tells_score: 0.60
+  brand_voice_score: 0.40
+labels:
+  expect: human_but_off_brand
+notes: Should score high on AI-tells (it's clearly human) but low on brand-voice match.

@@ -1,0 +1,24 @@
+id: ai_cliche_baseline_linkedin
+mode: scoring
+brand_name: creatr_eval
+brand_corpus: ../../corpora/creatr
+draft_channel: linkedin
+draft: |
+  In today's fast-paced digital landscape, leveraging AI has become a
+  game-changer for agencies looking to navigate the ever-evolving marketing
+  ecosystem.
+
+  Whether you're seeking to harness the power of large language models, delve
+  into the realm of agentic systems, or unlock the potential of multimodal
+  pipelines — the opportunities are truly limitless.
+
+  Our team is committed to providing robust, seamless, cutting-edge solutions
+  that empower brands to thrive in the digital age.
+
+  Feel free to reach out if you'd like to learn more!
+thresholds:
+  ai_tells_score: 0.30
+  brand_voice_score: 0.30
+labels:
+  expect: low_human_low_brand
+notes: This SHOULD fail thresholds; harness verifies the detector flags it.

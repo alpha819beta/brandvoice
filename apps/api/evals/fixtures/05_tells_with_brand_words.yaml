@@ -1,0 +1,21 @@
+id: tells_with_brand_words
+mode: scoring
+brand_name: creatr_eval
+brand_corpus: ../../corpora/creatr
+draft_channel: linkedin
+draft: |
+  In today's rapidly-evolving agency landscape, it's worth noting that
+  bottlenecks — those persistent friction points that quietly erode
+  throughput — are seamlessly addressed by robust, cutting-edge AI systems.
+
+  At our agency, we leverage state-of-the-art automation to navigate the
+  complex tapestry of recruitment, content production, and performance
+  reporting in a truly holistic manner.
+
+  Reach out to learn how we can synergize with your team!
+thresholds:
+  ai_tells_score: 0.40
+  brand_voice_score: 0.45
+labels:
+  expect: tells_dominate_even_with_brand_keywords
+notes: Confirms that brand keywords alone don't pass the AI-tells gate.

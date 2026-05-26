@@ -1,0 +1,21 @@
+{
+  "name": "brandvoice",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Agentic content engine that doesn't sound AI-generated.",
+  "scripts": {
+    "db:up": "docker compose up -d postgres",
+    "db:down": "docker compose down",
+    "db:logs": "docker compose logs -f postgres",
+    "api:install": "cd apps/api && python -m pip install -e \".[dev]\"",
+    "api:migrate": "cd apps/api && alembic upgrade head",
+    "api:dev": "cd apps/api && uvicorn brandvoice.main:app --reload --host 0.0.0.0 --port 8000",
+    "api:eval": "cd apps/api && python -m brandvoice.eval",
+    "web:install": "cd apps/web && npm install",
+    "web:dev": "cd apps/web && npm run dev",
+    "dev": "concurrently -n db,api,web -c blue,green,magenta \"npm run db:up && npm run db:logs\" \"npm run api:dev\" \"npm run web:dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

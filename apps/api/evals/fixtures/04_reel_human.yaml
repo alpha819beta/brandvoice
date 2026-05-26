@@ -1,0 +1,23 @@
+id: reel_human_baseline
+mode: scoring
+brand_name: creatr_eval
+brand_corpus: ../../corpora/creatr
+draft_channel: reel
+draft: |
+  HOOK: Your AI integration isn't broken. It was never built.
+
+  BEAT 1: Most agencies' "AI" is one Zapier flow.
+    ON-SCREEN: 1 flow ≠ a system
+
+  BEAT 2: No queue. No retries. No audit trail.
+    ON-SCREEN: where's the audit trail?
+
+  BEAT 3: Real systems log every call. Every fallback. Every cost.
+    ON-SCREEN: every. single. call.
+
+  CTA: If yours doesn't, it's a liability.
+thresholds:
+  ai_tells_score: 0.65
+  brand_voice_score: 0.45
+labels:
+  expect: high_human_reel
